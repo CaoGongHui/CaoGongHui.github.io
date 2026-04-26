@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dear</title>
+    <meta
+      name="description"
+      content="A minimal static blog for GitHub Pages, styled like a quiet letter."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="site-mark" href="./index.html">Dear</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#posts">Posts</a>
+          <a href="#about">About</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <p class="eyebrow">Minimal static blog</p>
+          <h1>Write as if every post were a letter.</h1>
+          <p class="intro">
+            Built for GitHub Pages. One page, one voice, no framework.
+          </p>
+        </section>
+
+        <section class="featured-letter" aria-labelledby="featured-title">
+          <div class="letter-card">
+            <p class="letter-date">April 26, 2026</p>
+            <h2 id="featured-title">Dear reader,</h2>
+            <p>
+              This template keeps the structure light: a homepage, a post page,
+              and a typography-first reading experience.
+            </p>
+            <a class="read-link" href="./posts/hello.html">Read the first post</a>
+          </div>
+        </section>
+
+        <section class="post-list" id="posts" aria-labelledby="posts-title">
+          <div class="section-head">
+            <p class="eyebrow">Archive</p>
+            <h2 id="posts-title">Recent notes</h2>
+          </div>
+          <article class="post-item">
+            <div class="post-meta">
+              <span>01</span>
+              <time datetime="2026-04-26">2026.04.26</time>
+            </div>
+            <div class="post-copy">
+              <h3><a href="./posts/hello.html">Hello from Dear</a></h3>
+              <p>
+                A first post about building a calm, static blog with nothing
+                except plain files.
+              </p>
+            </div>
+          </article>
+          <article class="post-item">
+            <div class="post-meta">
+              <span>02</span>
+              <time datetime="2026-04-20">2026.04.20</time>
+            </div>
+            <div class="post-copy">
+              <h3><a href="./posts/rituals.html">Publishing rituals</a></h3>
+              <p>
+                A short note on editing less, publishing faster, and keeping the
+                archive readable.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="about-title">
+          <div class="section-head">
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">A simple foundation</h2>
+          </div>
+          <p>
+            Replace the text, add more files under <code>posts/</code>, and
+            publish this repository through GitHub Pages.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Dear is a static template for writing online without ceremony.</p>
+      </footer>
+    </div>
+  </body>
+</html>
