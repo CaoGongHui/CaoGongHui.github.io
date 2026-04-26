@@ -15,6 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../styles.css" />
+    <script defer src="../scripts/markdown-post.js"></script>
   </head>
   <body>
     <div class="page-shell post-page">
@@ -26,23 +27,11 @@
         </nav>
       </header>
 
-      <article class="post-article">
-        <p class="post-kicker">Letter 01</p>
-        <h1 class="post-title">Hello from Dear</h1>
-        <p class="post-date">April 26, 2026</p>
-
-        <div class="post-body">
-          <p>Every minimal blog should begin with a single clear page.</p>
-          <p>
-            This template is built from static files only, so it can be pushed
-            directly to a GitHub repository and published with GitHub Pages.
-          </p>
-          <p>
-            Add more posts by copying this file, editing the title and date,
-            then linking the new page from the homepage archive.
-          </p>
-        </div>
-
+      <article class="post-article" data-markdown="./hello.md">
+        <p class="post-kicker">Loading</p>
+        <h1 class="post-title">Loading post...</h1>
+        <p class="post-date"></p>
+        <div class="post-body"></div>
         <a class="back-link" href="../index.html">Back to home</a>
       </article>
     </div>

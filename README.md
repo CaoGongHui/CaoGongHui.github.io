@@ -6,7 +6,8 @@ A minimal static blog template for GitHub Pages.
 
 - `index.html`: homepage
 - `styles.css`: shared styles
-- `posts/`: post pages
+- `posts/`: post pages and markdown source
+- `scripts/markdown-post.js`: markdown renderer for posts
 
 ## Publish with GitHub Pages
 
@@ -17,6 +18,17 @@ A minimal static blog template for GitHub Pages.
 
 ## Add a new post
 
-1. Copy a file from `posts/`.
-2. Change the title, date, and body text.
-3. Add a new archive item to `index.html`.
+1. Copy a pair like `posts/hello.html` and `posts/hello.md`.
+2. Update `data-markdown` in the HTML file if the markdown filename changes.
+3. Edit the markdown file front matter and body text.
+4. Add a new archive item to `index.html`.
+
+## Markdown front matter
+
+```md
+---
+title: Your post title
+date: 2026-04-26
+kicker: Letter 03
+---
+```
